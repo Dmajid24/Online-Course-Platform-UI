@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>EduPro Course</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SkillUp 🚀</h1>
+        <nav>
+          <a href="#">Home</a>
+          <a href="#">Courses</a>
+          <a href="#">My Learning</a>
+          <a href="#">Profile</a>
+        </nav>
+      </header>
+      
+      <section class="hero">
+        <div class="hero-text">
+          <h2>Upgrade Your Skills, Level Up Your Future</h2>
+          <p>Belajar coding, design, dan teknologi terbaru dengan cara yang seru dan interaktif.</p>
+          <button class="btn" onclick="startLearning()">Start Learning</button>
+        </div>
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" />
+      </section>
+      
+      <section class="courses">
+        <h3>🔥 Popular Courses</h3>
+        <div class="course-grid">
+          <div class="card" onclick="progress(this)">
+            <h4>Web Development</h4>
+            <p>HTML, CSS, JS</p>
+            <div class="progress"><div class="progress-bar"></div></div>
+          </div>
+          <div class="card" onclick="progress(this)">
+            <h4>UI/UX Design</h4>
+            <p>Figma & Design Thinking</p>
+            <div class="progress"><div class="progress-bar"></div></div>
+          </div>
+          <div class="card" onclick="progress(this)">
+            <h4>Data Science</h4>
+            <p>Python & Machine Learning</p>
+            <div class="progress"><div class="progress-bar"></div></div>
+          </div>
+        </div>
+      </section>
+      
+      <footer>
+        © 2026 SkillUp Academy — Learn Smart, Grow Fast
+      </footer>
+      
+      <script>
+      function startLearning() {
+        alert("Let’s start your learning journey! 🚀");
+      }
+      
+      function progress(card) {
+        const bar = card.querySelector(".progress-bar");
+        let current = parseInt(bar.style.width) || 0;
+        if (current < 100) {
+          bar.style.width = current + 25 + "%";
+        } else {
+          alert("Course Completed! 🎉");
+        }
+      }
+      </script>
+      
+    </body>
+</html>
